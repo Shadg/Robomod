@@ -1,0 +1,17 @@
+{
+  "itemGroup.robomod": "RoboMod",
+  "item.robomod.scrap": "Scrap",
+  "item.robomod.titan_core": "Titan Core",
+  "item.robomod.laser_blaster": "Laser Blaster",
+  "item.robomod.ray_staff": "Ray Staff",
+  "item.robomod.titan_blade": "Titan Blade",
+  "item.robomod.titan_beacon": "Titan Beacon",
+  "entity.robomod.laser_bot": "Laser Bot",
+  "item.robomod.laser_bot_spawn_egg": "Laser Bot Spawn Egg",
+  "entity.robomod.ray_bot": "Ray Bot",
+  "item.robomod.ray_bot_spawn_egg": "Ray Bot Spawn Egg",
+  "entity.robomod.bomber_bot": "Bomber Bot",
+  "item.robomod.bomber_bot_spawn_egg": "Bomber Bot Spawn Egg",
+  "entity.robomod.titan_bot": "Titan Bot",
+  "item.robomod.titan_bot_spawn_egg": "Titan Bot Spawn Egg"
+}

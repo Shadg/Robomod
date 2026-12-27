@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "robomod:item/ray_bot_spawn_egg"
+  }
+}
