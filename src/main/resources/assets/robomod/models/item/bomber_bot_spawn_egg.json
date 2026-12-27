@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "robomod:item/bomber_bot_spawn_egg"
-  }
-}
